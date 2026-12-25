@@ -1,0 +1,7 @@
+segment,tenor_years,input_spread_bps,repriced_spread_bps,hazard_rate_pct,survival_pct,default_probability_pct
+0 to 1 years,1.0,45.0,45.0,0.7472,99.26,0.74
+1 to 2 years,2.0,58.0,58.0,1.1876,98.08,1.92
+2 to 3 years,3.0,72.0,72.0,1.6914,96.44,3.56
+3 to 5 years,5.0,95.0,95.0,2.2225,92.25,7.75
+5 to 7 years,7.0,108.0,108.0,2.439,87.85,12.15
+7 to 10 years,10.0,122.0,122.0,2.7371,80.93,19.07

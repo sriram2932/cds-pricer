@@ -1,0 +1,14 @@
+Bootstrapped hazard curve for Harbourline Retail Group (sample curve) (recovery 40%, risk-free 3.00%)
+
+Segment        Input spread  Repriced  Hazard rate  Survival  P(default)
+-------------  ------------  --------  -----------  --------  ----------
+0 to 1 years   45bp          45.00bp   0.747%       99.26%    0.74%     
+1 to 2 years   58bp          58.00bp   1.188%       98.08%    1.92%     
+2 to 3 years   72bp          72.00bp   1.691%       96.44%    3.56%     
+3 to 5 years   95bp          95.00bp   2.223%       92.25%    7.75%     
+5 to 7 years   108bp         108.00bp  2.439%       87.85%    12.15%    
+7 to 10 years  122bp         122.00bp  2.737%       80.93%    19.07%    
+
+Each segment hazard rate is solved so the par spread at that tenor reprices the input. Repricing matches to the cent of a basis point, which is the check that the bootstrap worked.
+
+Sample data only. Made up entities, made up hazard rates, no live prices. A learning model with simplified assumptions, not financial advice and not a trading tool.
