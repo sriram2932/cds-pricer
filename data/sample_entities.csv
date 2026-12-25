@@ -1,0 +1,9 @@
+entity,sector,notional,tenor_years,coupon_bps,recovery_rate,hazard_rate,risk_free_rate,payments_per_year,currency
+Meridian Port Services,Ports and logistics,10000000,5,100,0.4,0.0015,0.03,4,SGD
+Tuas Precision Components,Manufacturing,10000000,5,100,0.4,0.004,0.03,4,SGD
+Harbourline Retail Group,Retail,10000000,5,100,0.4,0.01,0.031,4,SGD
+Kranji Building Materials,Construction supply,10000000,5,100,0.35,0.02,0.03,4,SGD
+Sentosa Leisure Holdings,Hospitality,10000000,7,100,0.3,0.035,0.032,4,SGD
+Jurong Offshore Fabrication,Marine and offshore,10000000,5,500,0.25,0.06,0.03,4,SGD
+Pandan Freight Lines,Shipping,10000000,3,500,0.2,0.09,0.028,4,SGD
+Northpoint Property Trust,Property,10000000,10,500,0.15,0.15,0.034,4,SGD

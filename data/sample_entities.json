@@ -1,0 +1,101 @@
+{
+  "note": "Made up entities and hazard rates for learning. No live prices.",
+  "contracts": [
+    {
+      "entity": "Meridian Port Services",
+      "sector": "Ports and logistics",
+      "notional": 10000000,
+      "tenor_years": 5,
+      "coupon_bps": 100,
+      "recovery_rate": 0.4,
+      "hazard_rate": 0.0015,
+      "risk_free_rate": 0.03,
+      "payments_per_year": 4,
+      "currency": "SGD"
+    },
+    {
+      "entity": "Tuas Precision Components",
+      "sector": "Manufacturing",
+      "notional": 10000000,
+      "tenor_years": 5,
+      "coupon_bps": 100,
+      "recovery_rate": 0.4,
+      "hazard_rate": 0.004,
+      "risk_free_rate": 0.03,
+      "payments_per_year": 4,
+      "currency": "SGD"
+    },
+    {
+      "entity": "Harbourline Retail Group",
+      "sector": "Retail",
+      "notional": 10000000,
+      "tenor_years": 5,
+      "coupon_bps": 100,
+      "recovery_rate": 0.4,
+      "hazard_rate": 0.01,
+      "risk_free_rate": 0.031,
+      "payments_per_year": 4,
+      "currency": "SGD"
+    },
+    {
+      "entity": "Kranji Building Materials",
+      "sector": "Construction supply",
+      "notional": 10000000,
+      "tenor_years": 5,
+      "coupon_bps": 100,
+      "recovery_rate": 0.35,
+      "hazard_rate": 0.02,
+      "risk_free_rate": 0.03,
+      "payments_per_year": 4,
+      "currency": "SGD"
+    },
+    {
+      "entity": "Sentosa Leisure Holdings",
+      "sector": "Hospitality",
+      "notional": 10000000,
+      "tenor_years": 7,
+      "coupon_bps": 100,
+      "recovery_rate": 0.3,
+      "hazard_rate": 0.035,
+      "risk_free_rate": 0.032,
+      "payments_per_year": 4,
+      "currency": "SGD"
+    },
+    {
+      "entity": "Jurong Offshore Fabrication",
+      "sector": "Marine and offshore",
+      "notional": 10000000,
+      "tenor_years": 5,
+      "coupon_bps": 500,
+      "recovery_rate": 0.25,
+      "hazard_rate": 0.06,
+      "risk_free_rate": 0.03,
+      "payments_per_year": 4,
+      "currency": "SGD"
+    },
+    {
+      "entity": "Pandan Freight Lines",
+      "sector": "Shipping",
+      "notional": 10000000,
+      "tenor_years": 3,
+      "coupon_bps": 500,
+      "recovery_rate": 0.2,
+      "hazard_rate": 0.09,
+      "risk_free_rate": 0.028,
+      "payments_per_year": 4,
+      "currency": "SGD"
+    },
+    {
+      "entity": "Northpoint Property Trust",
+      "sector": "Property",
+      "notional": 10000000,
+      "tenor_years": 10,
+      "coupon_bps": 500,
+      "recovery_rate": 0.15,
+      "hazard_rate": 0.15,
+      "risk_free_rate": 0.034,
+      "payments_per_year": 4,
+      "currency": "SGD"
+    }
+  ]
+}

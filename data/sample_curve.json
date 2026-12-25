@@ -1,0 +1,32 @@
+{
+  "entity": "Harbourline Retail Group (sample curve)",
+  "recovery_rate": 0.4,
+  "risk_free_rate": 0.03,
+  "payments_per_year": 4,
+  "points": [
+    {
+      "tenor_years": 1,
+      "spread_bps": 45
+    },
+    {
+      "tenor_years": 2,
+      "spread_bps": 58
+    },
+    {
+      "tenor_years": 3,
+      "spread_bps": 72
+    },
+    {
+      "tenor_years": 5,
+      "spread_bps": 95
+    },
+    {
+      "tenor_years": 7,
+      "spread_bps": 108
+    },
+    {
+      "tenor_years": 10,
+      "spread_bps": 122
+    }
+  ]
+}
